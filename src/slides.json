@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "title": "The Future of AI",
+    "author": "Hyper AI",
+    "theme": "pitch-dark",
+    "brandColor": "#3b82f6"
+  },
+  "slides": [
+    {
+      "type": "title",
+      "title": "The Future of AI",
+      "subtitle": "How artificial intelligence is reshaping every industry",
+      "notes": "Welcome the audience, set the tone for innovation."
+    },
+    {
+      "type": "section",
+      "title": "The Landscape",
+      "subtitle": "Where we are today"
+    },
+    {
+      "type": "stat",
+      "title": "AI by the Numbers",
+      "stats": [
+        { "value": "$184B", "label": "Global AI market size (2025)" },
+        { "value": "72%", "label": "Enterprises using AI in production" },
+        { "value": "10x", "label": "Productivity gains in code generation" }
+      ]
+    },
+    {
+      "type": "content",
+      "title": "Key Breakthroughs",
+      "bullets": [
+        "Foundation models with trillion-parameter scale",
+        "Multimodal reasoning across text, image, and code",
+        "Autonomous agents that plan, act, and reflect",
+        "Real-time voice and video understanding"
+      ]
+    },
+    {
+      "type": "two-column",
+      "title": "Then vs Now",
+      "left": {
+        "heading": "2020",
+        "bullets": [
+          "Single-task models",
+          "Prompt engineering as art",
+          "Text-only interfaces",
+          "Manual tool integration"
+        ]
+      },
+      "right": {
+        "heading": "2026",
+        "bullets": [
+          "General-purpose agents",
+          "Structured tool use",
+          "Multimodal native",
+          "Autonomous workflows"
+        ]
+      }
+    },
+    {
+      "type": "section",
+      "title": "The Agent Era",
+      "subtitle": "From chatbots to autonomous systems"
+    },
+    {
+      "type": "content",
+      "title": "What Makes an Agent",
+      "bullets": [
+        "Perception — understands context from multiple sources",
+        "Reasoning — plans multi-step actions toward a goal",
+        "Action — executes tools, APIs, and code autonomously",
+        "Memory — learns from past interactions and outcomes",
+        "Reflection — evaluates results and self-corrects"
+      ]
+    },
+    {
+      "type": "image",
+      "title": "Agent Architecture",
+      "imageUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200&q=80",
+      "caption": "Modern AI systems combine reasoning, tools, and memory"
+    },
+    {
+      "type": "quote",
+      "quote": "The best way to predict the future is to invent it.",
+      "attribution": "Alan Kay"
+    },
+    {
+      "type": "content",
+      "title": "Industries Being Transformed",
+      "bullets": [
+        "Healthcare — drug discovery, diagnostics, personalized treatment",
+        "Finance — fraud detection, algorithmic trading, risk modeling",
+        "Education — adaptive learning, automated tutoring",
+        "Engineering — code generation, testing, deployment automation",
+        "Creative — content generation, design, music composition"
+      ]
+    },
+    {
+      "type": "stat",
+      "title": "The Impact",
+      "stats": [
+        { "value": "40%", "label": "Tasks automatable by 2030" },
+        { "value": "$15.7T", "label": "AI contribution to global GDP" },
+        { "value": "97M", "label": "New jobs created by AI" }
+      ]
+    },
+    {
+      "type": "closing",
+      "title": "Thank You",
+      "subtitle": "Let's build the future together",
+      "contactInfo": [
+        "hello@hyper.ai",
+        "hyper.ai",
+        "@hyperai"
+      ]
+    }
+  ]
+}
